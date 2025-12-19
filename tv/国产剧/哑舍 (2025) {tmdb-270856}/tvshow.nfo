@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<tvshow>
+  <plot><![CDATA[来自未来的古董店老板毕之和活在现代的宠物医生苏北陆组成合作伙伴，一起踏上寻回古董的时光之旅。不同时期的风土人情、跌宕起伏的人生境遇，在二人的穿针引线间被娓娓道来。在这一过程中，他们收获了跨时空的友情，最终满怀乐观地面对各自的人生……]]></plot>
+  <outline><![CDATA[来自未来的古董店老板毕之和活在现代的宠物医生苏北陆组成合作伙伴，一起踏上寻回古董的时光之旅。不同时期的风土人情、跌宕起伏的人生境遇，在二人的穿针引线间被娓娓道来。在这一过程中，他们收获了跨时空的友情，最终满怀乐观地面对各自的人生……]]></outline>
+  <lockdata>false</lockdata>
+  <dateadded>2025-12-19 15:19:20</dateadded>
+  <title>哑舍</title>
+  <originaltitle>哑舍</originaltitle>
+  <actor>
+    <name>高伟光</name>
+    <role>Bi Zhi</role>
+    <type>Actor</type>
+    <tmdbid>1686321</tmdbid>
+  </actor>
+  <actor>
+    <name>梁靖康</name>
+    <role>Su Beilu</role>
+    <type>Actor</type>
+    <tmdbid>2050467</tmdbid>
+  </actor>
+  <actor>
+    <name>张淼怡</name>
+    <role>Miao Tong</role>
+    <type>Actor</type>
+    <tmdbid>3372607</tmdbid>
+  </actor>
+  <actor>
+    <name>毛晓慧</name>
+    <role>Ye Liangyin</role>
+    <type>Actor</type>
+    <tmdbid>2642081</tmdbid>
+  </actor>
+  <actor>
+    <name>吕小雨</name>
+    <type>Actor</type>
+    <tmdbid>2343728</tmdbid>
+  </actor>
+  <rating>10</rating>
+  <year>2025</year>
+  <sorttitle>哑舍</sorttitle>
+  <imdb_id>tt32021491</imdb_id>
+  <tmdbid>270856</tmdbid>
+  <premiered>2025-12-17</premiered>
+  <releasedate>2025-12-17</releasedate>
+  <runtime>0</runtime>
+  <genre>剧情</genre>
+  <genre>Sci-Fi &amp; Fantasy</genre>
+  <studio>Tencent Video</studio>
+  <uniqueid type="tmdb">270856</uniqueid>
+  <uniqueid type="imdb">tt32021491</uniqueid>
+  <episodeguide>{"tmdb":"270856","imdb":"tt32021491"}</episodeguide>
+  <season>-1</season>
+  <episode>-1</episode>
+  <displayorder>aired</displayorder>
+  <status>Continuing</status>
+</tvshow>

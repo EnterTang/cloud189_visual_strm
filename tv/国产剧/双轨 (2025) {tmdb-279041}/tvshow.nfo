@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<tvshow>
+  <plot><![CDATA[姜暮九岁之前是活在蜜罐里的妹妹，靳朝是天之骄子的哥哥。他们的人生从她九岁那年起迈入两条无法相交的轨道。那年父母离婚，爸爸和哥哥远赴泰国谋生，她得知哥哥被领养的秘密，只身飞往泰国。再见面，曾经的翩翩少年从白色变成灰色，一个满身市井锋芒的青年，他打拳、赛车，在她完全陌生的世界危机重重。虽如愿重逢，但她面对他，也有不可言说的拘谨不安，她义无反顾奔赴的哥哥竟变成陌生人。从陌生人到恋人，姜暮走了看得见的100步，靳朝刚开始步步退，而后决心勇敢面对爱，走了别人看不见的120步。炼狱里的靳朝太苦，想把姜暮挡在炼狱之外，姜暮却孤注一掷，坚定地走向他，要带靳朝回国、回家，两人用自己的方式实现双向奔赴。从此，朝为日，暮为月，日月同辉，朝朝暮暮再不分离。]]></plot>
+  <outline><![CDATA[姜暮九岁之前是活在蜜罐里的妹妹，靳朝是天之骄子的哥哥。他们的人生从她九岁那年起迈入两条无法相交的轨道。那年父母离婚，爸爸和哥哥远赴泰国谋生，她得知哥哥被领养的秘密，只身飞往泰国。再见面，曾经的翩翩少年从白色变成灰色，一个满身市井锋芒的青年，他打拳、赛车，在她完全陌生的世界危机重重。虽如愿重逢，但她面对他，也有不可言说的拘谨不安，她义无反顾奔赴的哥哥竟变成陌生人。从陌生人到恋人，姜暮走了看得见的100步，靳朝刚开始步步退，而后决心勇敢面对爱，走了别人看不见的120步。炼狱里的靳朝太苦，想把姜暮挡在炼狱之外，姜暮却孤注一掷，坚定地走向他，要带靳朝回国、回家，两人用自己的方式实现双向奔赴。从此，朝为日，暮为月，日月同辉，朝朝暮暮再不分离。]]></outline>
+  <lockdata>false</lockdata>
+  <dateadded>2025-12-19 15:41:46</dateadded>
+  <title>双轨</title>
+  <originaltitle>双轨</originaltitle>
+  <actor>
+    <name>虞书欣</name>
+    <role>Jiang Mu</role>
+    <type>Actor</type>
+    <tmdbid>2140103</tmdbid>
+  </actor>
+  <actor>
+    <name>何与</name>
+    <role>Jin Zhao</role>
+    <type>Actor</type>
+    <tmdbid>2650306</tmdbid>
+  </actor>
+  <actor>
+    <name>吴翊歌</name>
+    <role>Lin Sui</role>
+    <type>Actor</type>
+    <tmdbid>1292043</tmdbid>
+  </actor>
+  <actor>
+    <name>费启鸣</name>
+    <role>San Lai</role>
+    <type>Actor</type>
+    <tmdbid>2633279</tmdbid>
+  </actor>
+  <actor>
+    <name>孙美林</name>
+    <role>Wan Qing</role>
+    <type>Actor</type>
+    <tmdbid>4556659</tmdbid>
+  </actor>
+  <actor>
+    <name>李澳</name>
+    <role>Na Na</role>
+    <type>Actor</type>
+    <tmdbid>3133580</tmdbid>
+  </actor>
+  <actor>
+    <name>管梓净</name>
+    <role>Jin Feng Zi</role>
+    <type>Actor</type>
+    <tmdbid>2824064</tmdbid>
+  </actor>
+  <actor>
+    <name>卡斯柏</name>
+    <role>He Zhang</role>
+    <type>Actor</type>
+    <tmdbid>1755282</tmdbid>
+  </actor>
+  <actor>
+    <name>李飞扬</name>
+    <role>Tie Gongji</role>
+    <type>Actor</type>
+    <tmdbid>5136692</tmdbid>
+  </actor>
+  <actor>
+    <name>栾元晖</name>
+    <role>Jin Qiang</role>
+    <type>Actor</type>
+    <tmdbid>2050318</tmdbid>
+  </actor>
+  <trailer>http://www.youtube.com/watch?v=yuh47Lg-2vE</trailer>
+  <rating>8</rating>
+  <year>2025</year>
+  <sorttitle>双轨</sorttitle>
+  <imdb_id>tt36596644</imdb_id>
+  <tmdbid>279041</tmdbid>
+  <premiered>2025-12-12</premiered>
+  <releasedate>2025-12-12</releasedate>
+  <runtime>0</runtime>
+  <genre>剧情</genre>
+  <studio>iQiyi</studio>
+  <uniqueid type="tmdb">279041</uniqueid>
+  <uniqueid type="imdb">tt36596644</uniqueid>
+  <uniqueid type="tvdb">460322</uniqueid>
+  <tvdbid>460322</tvdbid>
+  <episodeguide>{"tmdb":"279041","imdb":"tt36596644","tvdb":"460322"}</episodeguide>
+  <id>460322</id>
+  <season>-1</season>
+  <episode>-1</episode>
+  <displayorder>aired</displayorder>
+  <status>Continuing</status>
+</tvshow>

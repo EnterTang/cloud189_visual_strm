@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<tvshow>
+  <plot><![CDATA[混迹码头的帮会成员林昔，因一把钥匙被迫卷入了军统与日本侵略者之间的情报战争中，因此也与好兄弟李云飞共同结识了进步女学生苏楠及正直有原则的军统特工周应群。钥匙背后的真相层层剥落，帮派之争、家国之乱也随之而来。纷争中，林昔、周应群和李云飞历经生死，成为兄弟；林昔对苏楠萌生了爱情，产生了对共产主义信仰的向往。七年过后，散落于天涯的三兄弟重聚于锦州，再相见时三人地位也已天差地别，三人各怀目的，在情报战场上为各自所代表的的阵营相互争夺。新仇旧恨，理想相悖，在情报之争与枪林弹雨中，三兄弟坦然接受各自的命运，释怀选择，相互和解，用血与肉、极致爱恨、至高理想，破解了敌人的阴谋,坚守了自己的心中理想与信念。]]></plot>
+  <outline><![CDATA[混迹码头的帮会成员林昔，因一把钥匙被迫卷入了军统与日本侵略者之间的情报战争中，因此也与好兄弟李云飞共同结识了进步女学生苏楠及正直有原则的军统特工周应群。钥匙背后的真相层层剥落，帮派之争、家国之乱也随之而来。纷争中，林昔、周应群和李云飞历经生死，成为兄弟；林昔对苏楠萌生了爱情，产生了对共产主义信仰的向往。七年过后，散落于天涯的三兄弟重聚于锦州，再相见时三人地位也已天差地别，三人各怀目的，在情报战场上为各自所代表的的阵营相互争夺。新仇旧恨，理想相悖，在情报之争与枪林弹雨中，三兄弟坦然接受各自的命运，释怀选择，相互和解，用血与肉、极致爱恨、至高理想，破解了敌人的阴谋,坚守了自己的心中理想与信念。]]></outline>
+  <lockdata>false</lockdata>
+  <dateadded>2025-12-19 15:51:55</dateadded>
+  <title>前夜</title>
+  <originaltitle>前夜</originaltitle>
+  <actor>
+    <name>欧豪</name>
+    <role>Lin Xi</role>
+    <type>Actor</type>
+    <tmdbid>1355667</tmdbid>
+  </actor>
+  <actor>
+    <name>张慧雯</name>
+    <role>Su Nan</role>
+    <type>Actor</type>
+    <tmdbid>1376103</tmdbid>
+  </actor>
+  <actor>
+    <name>赵志伟</name>
+    <role>Zhou Yingqun</role>
+    <type>Actor</type>
+    <tmdbid>2300678</tmdbid>
+  </actor>
+  <actor>
+    <name>施诗</name>
+    <role>Wen Hua</role>
+    <type>Actor</type>
+    <tmdbid>2103412</tmdbid>
+  </actor>
+  <actor>
+    <name>任宥纶</name>
+    <role>Li Yunfei</role>
+    <type>Actor</type>
+    <tmdbid>2795064</tmdbid>
+  </actor>
+  <actor>
+    <name>王艺哲</name>
+    <role>Lin Yuan</role>
+    <type>Actor</type>
+    <tmdbid>2725406</tmdbid>
+  </actor>
+  <actor>
+    <name>阿丽亚</name>
+    <role>He Xiaoyuan</role>
+    <type>Actor</type>
+    <tmdbid>2634117</tmdbid>
+  </actor>
+  <actor>
+    <name>曹卫宇</name>
+    <role>Zhao Han</role>
+    <type>Actor</type>
+    <tmdbid>1924494</tmdbid>
+  </actor>
+  <actor>
+    <name>贾景晖</name>
+    <role>Jiang Wei</role>
+    <type>Actor</type>
+    <tmdbid>2230272</tmdbid>
+  </actor>
+  <actor>
+    <name>霍青</name>
+    <role>Xing Lixian</role>
+    <type>Actor</type>
+    <tmdbid>2048196</tmdbid>
+  </actor>
+  <actor>
+    <name>张帆</name>
+    <role>Cheng Siyi</role>
+    <type>Actor</type>
+    <tmdbid>2027655</tmdbid>
+  </actor>
+  <actor>
+    <name>赵滨</name>
+    <role>Zhu Qiwen</role>
+    <type>Actor</type>
+    <tmdbid>3146272</tmdbid>
+  </actor>
+  <actor>
+    <name>孙启恒</name>
+    <role>Qi Zili</role>
+    <type>Actor</type>
+    <tmdbid>2973247</tmdbid>
+  </actor>
+  <trailer>http://www.youtube.com/watch?v=5FfdQO_TBR4</trailer>
+  <rating>8</rating>
+  <year>2023</year>
+  <sorttitle>前夜</sorttitle>
+  <tmdbid>233607</tmdbid>
+  <premiered>2023-08-29</premiered>
+  <releasedate>2023-08-29</releasedate>
+  <enddate>2023-09-13</enddate>
+  <runtime>0</runtime>
+  <genre>剧情</genre>
+  <genre>悬疑</genre>
+  <studio>Tencent Video</studio>
+  <uniqueid type="tmdb">233607</uniqueid>
+  <uniqueid type="tvdb">438842</uniqueid>
+  <tvdbid>438842</tvdbid>
+  <episodeguide>{"tmdb":"233607","tvdb":"438842"}</episodeguide>
+  <id>438842</id>
+  <season>-1</season>
+  <episode>-1</episode>
+  <displayorder>aired</displayorder>
+  <status>Ended</status>
+</tvshow>
